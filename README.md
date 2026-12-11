@@ -108,20 +108,19 @@ JavaScript | HTML | CSS
 
 ---
 
+
 ## 📈 Contribution Graph
 
 <div align="center">
-
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Priyаnshi4455/Priyаnshi4455/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Priyаnshi4455/Priyаnshi4455/output/github-contribution-grid-snake.svg" />
-    <img width="100%"
-      src="https://raw.githubusercontent.com/Priyаnshi4455/Priyаnshi4455/output/github-contribution-grid-snake.svg"
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Priy anshi4455/Priy anshi4455/output/github-contribution-grid-snake-dark.svg" />
+    <img
+      width="100%"
+      src="https://raw.githubusercontent.com/Priy anshi4455/Priy anshi4455/output/github-contribution-grid-snake.svg"
       alt="GitHub Contribution Graph" />
   </picture>
-
 </div>
 
 ---
