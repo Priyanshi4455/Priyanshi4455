@@ -4,9 +4,7 @@ name: Update GitHub Streak Stats
 on:
   schedule:
     - cron: "0 3 * * *"
-
   workflow_dispatch:
-
   push:
     paths:
       - ".github/workflows/streak-stats.yml"
@@ -19,20 +17,22 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate Streak Stats
+      - name: Create profile directory
+        run: mkdir -p profile
+
+      - name: Generate streak SVG
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&background=0f172a&timezone=Asia%2FKolkata
+          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&background=0f172a&disable_animations=true
           path: profile/streak.svg
 
-      - name: Commit Updated Stats
+      - name: Commit updated streak
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/streak.svg
           git commit -m "Update GitHub streak stats" || exit 0
           git push
-
