@@ -1,5 +1,5 @@
 
-name: Generate Contribution Snake
+name: Generate Contribution Graph
 
 on:
   schedule:
@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake Animation
+      - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Priyanshi4455
@@ -27,7 +27,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Deploy Snake to Output Branch
+      - name: Publish generated SVG
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
