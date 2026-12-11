@@ -15,7 +15,7 @@
 
 ---
 
-## 🌟 About Me
+##  About Me
 
 * **Tech Student** passionate about making sense of data and uncovering actionable insights.
 * Currently building interactive reports and dashboards using **Power BI, Excel, and SQL**.
@@ -24,9 +24,9 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-### 📊 Data Analytics & Visualization
+###  Data Analytics & Visualization
 <p>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
@@ -34,19 +34,19 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
-### 💻 Programming Languages
+###  Programming Languages
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,c,js" />
 </p>
 
-### 🌐 Web & Tools
+###  Web & Tools
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 🔹 EduHub
 - Modern education platform UI with structured learning layout
@@ -87,7 +87,7 @@ JavaScript | HTML | CSS
 
 ---
 
-## ⚡ GitHub Command Center
+##  GitHub Command Center
 
 <div align="center">
   <!-- Reliable Mirror for GitHub Stats -->
@@ -103,7 +103,7 @@ JavaScript | HTML | CSS
 
 <br/>
 
-## 📈 Contribution Graph
+##  Contribution Graph
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Priyanshi4455&theme=tokyo-night&hide_border=true&area=true&bg_color=0f172a&color=36BCF7&line=36BCF7&point=ffffff"/>
@@ -111,7 +111,7 @@ JavaScript | HTML | CSS
 
 ---
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 <p>
   <a href="mailto:priyanshigangwar77@gmail.com">
@@ -127,6 +127,6 @@ JavaScript | HTML | CSS
 
 ---
 
-## 💡 Quote
+##  Quote
 
 "Learning, building, and improving one step at a time."
