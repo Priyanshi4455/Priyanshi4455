@@ -110,15 +110,17 @@ JavaScript | HTML | CSS
 ---
 
 
+
 <h2>📈 Contribution Graph</h2>
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/Priyanshi4455/Priy anshi4455/output/github-contribution-grid-snake.svg"
-    alt="GitHub Contribution Graph"
+    src="https://raw.githubusercontent.com/Priy anshi4455/Priy anshi4455/output/github-contribution-grid-snake-dark.svg"
+    alt="Priyanshi's GitHub Contribution Graph"
     width="100%"
   />
 </div>
+
 
 
 ---
