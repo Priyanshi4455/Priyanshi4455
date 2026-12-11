@@ -85,28 +85,43 @@ JavaScript | REST API | HTML | CSS
 **Tech Stack:**
 JavaScript | HTML | CSS
 
+
 ---
 
-##  GitHub Command Center
+## 📊 GitHub Command Center
 
 <div align="center">
-  <!-- Reliable Mirror for GitHub Stats -->
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Priyanshi4455&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" height="175" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Priyanshi4455&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" height="175" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Priyanshi4455&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub Stats" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshi4455&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top Languages" />
+
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Priyanshi4455&theme=tokyonight&hide_border=true&background=0f172a" />
+
+  <img width="70%" src="./profile/streak.svg" alt="GitHub Streak Stats" />
+
 </div>
 
-<br/>
+---
 
-##  Contribution Graph
+## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Priyanshi4455&theme=tokyo-night&hide_border=true&area=true&bg_color=0f172a&color=36BCF7&line=36BCF7&point=ffffff"/>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Priyаnshi4455/Priyаnshi4455/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Priyаnshi4455/Priyаnshi4455/output/github-contribution-grid-snake.svg" />
+    <img width="100%"
+      src="https://raw.githubusercontent.com/Priyаnshi4455/Priyаnshi4455/output/github-contribution-grid-snake.svg"
+      alt="GitHub Contribution Graph" />
+  </picture>
+
 </div>
 
 ---
