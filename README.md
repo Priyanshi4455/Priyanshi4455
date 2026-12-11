@@ -91,7 +91,7 @@ JavaScript | HTML | CSS
 
 ---
 
-## 📊 GitHub Command Center
+##  GitHub Command Center
 
 <div align="center">
 
@@ -109,22 +109,13 @@ JavaScript | HTML | CSS
 
 ---
 
-
-
-<h2>📈 Contribution Graph</h2>
+## 📈 Contribution Graph
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/Priy anshi4455/Priy anshi4455/output/github-contribution-grid-snake-dark.svg"
-    alt="Priyanshi's GitHub Contribution Graph"
-    width="100%"
-  />
+
+![Priyanshi's GitHub Contribution Snake](https://raw.githubusercontent.com/Priyanshi4455/Priyanshi4455/output/github-contribution-grid-snake.svg)
+
 </div>
-
-
-
----
-
 
 ---
 
