@@ -85,33 +85,21 @@ JavaScript | REST API | HTML | CSS
 **Tech Stack:**
 JavaScript | HTML | CSS
 
-
----
-
-
 ---
 
 ##  GitHub Command Center
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=Priyanshi4455&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub Stats" />
+##  GitHub Contribution Stats
 
-  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Priyanshi4455&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top Languages" />
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=Priyanshi4455&theme=tokyonight&hide_border=true&background=0f172a" alt="GitHub Streak" />
-</div>
+ <p align="center">
+  <img src="profile/contribution-stats.svg" alt="GitHub Contribution Stats" width="100%">
+</p>
 
 ---
 
-## 📈 Contribution Graph
-
-<div align="center">
+##  GitHub Contribution Graph
 
 ![Priyanshi's GitHub Contribution Snake](https://raw.githubusercontent.com/Priyanshi4455/Priyanshi4455/output/github-contribution-grid-snake.svg)
 
