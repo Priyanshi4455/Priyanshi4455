@@ -1,4 +1,4 @@
-<!-- 🔥 Banner -->
+<!--  Banner -->
 <img align="top" alt="Priyanshi Banner" width="100%" src="https://github.com/Priyanshi4455/Priyanshi4455/blob/main/priyanshi.png?raw=true" />
 
 <h1 align="center">Hey 👋, I'm Priyanshi Gangwar</h1>
