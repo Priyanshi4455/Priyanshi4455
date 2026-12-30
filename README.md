@@ -14,6 +14,7 @@
 <p align="right">
 <img src="https://komarev.com/ghpvc/?username=Priyanshi4455&label=Profile%20Views&color=36BCF7&style=for-the-badge" alt="Profile Views" />
 </p>
+
 ---
 
 ## 👩‍💻 About Me
@@ -23,12 +24,12 @@ I'm a Computer Applications student passionate about **Data Analytics, Business 
 I enjoy working with data, discovering patterns, creating meaningful visualizations and developing applications that solve practical problems.
 
 -  Exploring Data Analytics and Business Intelligence.
-- 🐍 Working with Python for data analysis and exploration.
-- 🗄️ Practicing SQL and relational database management.
-- 📈 Building interactive dashboards using Power BI and Excel.
-- 🤖 Exploring Machine Learning, Salesforce and AI-powered solutions.
-- 💻 Developing practical web applications and digital solutions.
-- 🚀 Believe in continuous learning and learning by building.
+-  Working with Python for data analysis and exploration.
+-  Practicing SQL and relational database management.
+-  Building interactive dashboards using Power BI and Excel.
+-  Exploring Machine Learning, Salesforce and AI-powered solutions.
+-  Developing practical web applications and digital solutions.
+-  Believe in continuous learning and learning by building.
 
 **My goal:** Transform data into actionable insights and use technology to create meaningful solutions.
 
