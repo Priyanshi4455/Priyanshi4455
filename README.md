@@ -184,12 +184,12 @@ A personal portfolio showcasing my technical skills, projects and development jo
 
 ## 🎯 Current Learning Journey
 
-- 📊 Improving Data Analytics and Business Intelligence skills.
-- 🐍 Strengthening Python and data manipulation.
-- 🗄️ Practicing SQL and advanced database queries.
-- 📈 Building insightful Power BI dashboards.
-- 🤖 Exploring Machine Learning and AI.
-- 💡 Working on practical projects and improving problem-solving skills.
+-  Improving Data Analytics and Business Intelligence skills.
+-  Strengthening Python and data manipulation.
+-  Practicing SQL and advanced database queries.
+-  Building insightful Power BI dashboards.
+-  Exploring Machine Learning and AI.
+-  Working on practical projects and improving problem-solving skills.
 
 ---
 
@@ -219,6 +219,6 @@ A personal portfolio showcasing my technical skills, projects and development jo
 
 **Thanks for visiting my GitHub profile!** 💙
 
-⭐ Feel free to explore my repositories and connect with me.
+ Feel free to explore my repositories and connect with me.
 
 </div>
