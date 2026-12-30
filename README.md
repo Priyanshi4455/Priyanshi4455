@@ -37,7 +37,7 @@ I enjoy working with data, discovering patterns, creating meaningful visualizati
 
 ## 🛠️ Tech Stack
 
-### 📊 Data Analytics & Visualization
+###  Data Analytics & Visualization
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -49,13 +49,13 @@ I enjoy working with data, discovering patterns, creating meaningful visualizati
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
-### 💻 Programming Languages
+###  Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,java,c,js" />
 </p>
 
-### 🗄️ Database & Development
+###  Database & Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,html,css,git,github,vscode" />
@@ -64,7 +64,7 @@ I enjoy working with data, discovering patterns, creating meaningful visualizati
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 📊 01. HR Workforce Analytics
 
