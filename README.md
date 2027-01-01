@@ -64,7 +64,7 @@ I enjoy working with data, discovering patterns, creating meaningful visualizati
 
 ---
 
-##  Featured Projects
+##  Featured Project
 
 ### 📊 01. HR Workforce Analytics
 
